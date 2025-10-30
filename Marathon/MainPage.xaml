@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Marathon.MainPage">
+
+    <ScrollView>
+        <StackLayout
+            Spacing="25"
+            Padding="30,30">
+            
+            <Label Text="Race Results" HorizontalTextAlignment="Center" FontSize="Large" />
+            <ListView x:Name="lstResults" />
+            <Picker x:Name="prkRace" ItemDisplayBinding="{Binding race_name}" HorizontalTextAlignment="Center" BackgroundColor="LightGray" FontSize="Medium" Title="Pick a Race" SelectedIndexChanged="PrkRace_OnSelectedIndexChanged" />
+            
+            
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
